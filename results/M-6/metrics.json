@@ -1,0 +1,28 @@
+{
+    "spacecraft": "MSL",
+    "channel": "M-6",
+    "model_type": "LSTMForecaster + Hybrid Flatline Guard",
+    "pred_steps": 10,
+    "ewma_span": 30,
+    "min_alert_duration": 3,
+    "flatline_guard_active": false,
+    "threshold_percentile": 99.0,
+    "threshold_value": 0.00012206342931932734,
+    "stat_threshold_value": 0.0001226021421570886,
+    "point_level": {
+        "precision": 0.17420596727622714,
+        "recall": 1.0,
+        "f1_score": 0.2967213114754098,
+        "roc_auc": 0.9901531728665208,
+        "tn": 970,
+        "fp": 858,
+        "fn": 0,
+        "tp": 181
+    },
+    "event_level": {
+        "true_events": 1,
+        "detected_events": 1,
+        "predicted_events": 1,
+        "false_alarm_events": 0
+    }
+}

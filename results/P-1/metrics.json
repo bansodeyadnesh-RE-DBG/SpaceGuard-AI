@@ -1,0 +1,28 @@
+{
+    "spacecraft": "SMAP",
+    "channel": "P-1",
+    "model_type": "LSTMForecaster + Hybrid Flatline Guard",
+    "pred_steps": 10,
+    "ewma_span": 30,
+    "min_alert_duration": 3,
+    "flatline_guard_active": true,
+    "threshold_percentile": 99.0,
+    "threshold_value": 1.81511470509288,
+    "stat_threshold_value": 1.3063513081373883,
+    "point_level": {
+        "precision": 1.0,
+        "recall": 0.0985352862849534,
+        "f1_score": 0.17939393939393938,
+        "roc_auc": 0.6169791069344237,
+        "tn": 7714,
+        "fp": 0,
+        "fn": 677,
+        "tp": 74
+    },
+    "event_level": {
+        "true_events": 3,
+        "detected_events": 2,
+        "predicted_events": 3,
+        "false_alarm_events": 0
+    }
+}

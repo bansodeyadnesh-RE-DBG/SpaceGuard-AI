@@ -1,0 +1,24 @@
+{
+    "model_type": "LSTMForecaster",
+    "pred_steps": 10,
+    "threshold_percentile": 99.0,
+    "ewma_span": 30,
+    "threshold_value": 1.1028001211938296,
+    "stat_threshold_value": 1.0839269166267809,
+    "point_level": {
+        "precision": 0.2962962962962963,
+        "recall": 0.010652463382157125,
+        "f1_score": 0.02056555269922879,
+        "roc_auc": 0.4859252566882563,
+        "tn": 7695,
+        "fp": 19,
+        "fn": 743,
+        "tp": 8
+    },
+    "event_level": {
+        "true_events": 3,
+        "detected_events": 2,
+        "predicted_events": 7,
+        "false_alarm_events": 4
+    }
+}
